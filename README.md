@@ -36,6 +36,8 @@ Each project uses real, named public data, leads with a plain-English summary, a
 | [hr-attrition-analytics](https://github.com/Oladayo-Omotayo/hr-attrition-analytics) | Why do good staff leave? | Overtime staff leave at 30.5% vs 10.4%; CV ROC-AUC 0.827 |
 | [stock-macro-risk](https://github.com/Oladayo-Omotayo/stock-macro-risk) | How much risk is hiding in a portfolio? | 8 funds, 2015–2026; volatility, drawdowns, macro regression, efficient frontier |
 | [species-distribution-modelling](https://github.com/Oladayo-Omotayo/species-distribution-modelling) | Where should conservation effort go first? | 10,367 GBIF butterfly records + climate data; spatial-CV ROC-AUC 0.806 |
+| [aqua-tourism-habitat-suitability](https://github.com/Oladayo-Omotayo/aqua-tourism-habitat-suitability) | Which dam is better for aqua tourism — Aiba or Okinni? | Companion to my co-authored Ajayi et al. (2025) paper; AHP ranking reproduced (solar radiation first), NASA POWER 2001–2025 climatology; suitability Okinni 0.678 vs Aiba 0.653, with sensitivity analysis |
+| [emerald-forest-butterfly-diversity](https://github.com/Oladayo-Omotayo/emerald-forest-butterfly-diversity) | How diverse are Emerald Forest Reserve's butterflies, and what does open data add? | Companion to my co-authored Alarape et al. (2025) field study (406 individuals, 31 species); GBIF landscape context: 447 cleaned records, 152 species, Shannon H = 4.649 |
 | [ekiti-citizen-science-survey](https://github.com/Oladayo-Omotayo/ekiti-citizen-science-survey) | Will communities join biodiversity citizen science? | 56 of 57 willing; SQL cleaning + Wolfram visualisation |
 
 ## Experience highlights
